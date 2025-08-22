@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ana Kunikata Nail Designer - Serviços e Cursos</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Script para traduzir o código React (JSX) para o navegador -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
   <script type="importmap">
 {
   "imports": {
@@ -16,9 +18,25 @@
   }
 }
 </script>
+<style>
+      body {
+        /* Layer a semi-transparent color over the image to create the watermark effect */
+        /* The RGBA color (255, 251, 247) matches the #FFFBF7 background */
+        background-image: 
+          linear-gradient(rgba(255, 251, 247, 0.92), rgba(255, 251, 247, 0.92)),
+          url('https://i.imgur.com/zChBONh.jpeg');
+          
+        /* Ensure the background image covers the whole page and stays fixed during scroll */
+        background-repeat: no-repeat;
+        background-position: center top;
+        background-size: cover;
+        background-attachment: fixed;
+      }
+</style>
 </head>
   <body class="bg-[#FFFBF7] text-neutral-800 antialiased">
     <div id="root"></div>
-    <script type="module" src="/index.tsx"></script>
+    <!-- O tipo foi alterado para "text/babel" para que o script acima possa traduzi-lo -->
+    <script type="text/babel" data-type="module" src="/index.tsx"></script>
   </body>
 </html>

@@ -13,10 +13,10 @@ export const VideoGallery: React.FC = () => {
   ];
 
   return (
-    <section id="gallery" className="bg-white py-20">
+    <section id="gallery" className="py-20">
       <div className="container mx-auto px-6 text-center">
         <h2 className="text-3xl md:text-4xl font-bold text-neutral-800 mb-4">
-          Conheça Meu <span className="text-pink-400">Trabalho</span>
+          Conheça Meu <span className="text-pink-400">Trabalho em Vídeo</span>
         </h2>
         <p className="text-lg text-neutral-600 max-w-2xl mx-auto mb-12">
           Veja na prática a dedicação e a técnica que aplico em cada atendimento e curso.

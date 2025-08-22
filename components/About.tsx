@@ -21,7 +21,7 @@ export const About: React.FC = () => {
               href="https://wa.me/5511973954333?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20voc%C3AA."
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-neutral-800 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-neutral-900 transition-all transform hover:scale-105"
+              className="bg-pink-400 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-pink-500 transition-all transform hover:scale-105 shadow-lg"
             >
               Fale Comigo
             </a>

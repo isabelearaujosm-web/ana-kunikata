@@ -10,7 +10,7 @@ const CourseCard: React.FC<{ title: string; subtitle: string; children: React.Re
         href="https://wa.me/5511973954333?text=Ol%C3%A1!%20Tenho%20interesse%20em%20um%20dos%20cursos." 
         target="_blank" 
         rel="noopener noreferrer"
-        className="mt-8 w-full text-center bg-neutral-800 text-white font-bold py-3 px-8 rounded-full hover:bg-neutral-900 transition-all transform hover:scale-105"
+        className="mt-8 w-full text-center bg-pink-400 text-white font-bold py-3 px-8 rounded-full hover:bg-pink-500 transition-all transform hover:scale-105"
       >
       Quero Aprender
     </a>
